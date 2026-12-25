@@ -333,3 +333,37 @@ http://43.152.224.209/qctv.fengshows.cn/live/0701pcc72.flv
 http://43.152.224.209/qctv.fengshows.cn/live/0701pin72.flv
 #EXTINF:-1 tvg-name="凤凰香港" group-title="🌊港·澳·台" tvg-logo="https://live.fanmingming.cn/tv/凤凰卫视香港台.png",凤凰香港
 http://43.152.224.209/qctv.fengshows.cn/live/0701phk72.flv
+#EXTINF:-1 tvg-name="TVB无线新闻" group-title="🌊港·澳·台" tvg-logo="",TVB无线新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/wxxw.flv
+#EXTINF:-1 tvg-name="TVB明珠" group-title="🌊港·澳·台" tvg-logo="",TVB明珠
+http://112.92.129.96:9898/hls/110/index.m3u8
+#EXTINF:-1 tvg-name="TVB星河" group-title="🌊港·澳·台" tvg-logo="",TVB星河
+http://tv.cloudcdn.me:80/live.ts?channelId=133059&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6
+#EXTINF:-1 tvg-name="RTHK32" group-title="🌊港·澳·台" tvg-logo="",RTHK32
+https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708708.m3u8
+#EXTINF:-1 tvg-name="台视新闻" group-title="🌊港·澳·台" tvg-logo="",台视新闻
+http://38.64.72.148/hls/modn/list/4013/playlist.m3u8
+#EXTINF:-1 tvg-name="TVBS亚洲" group-title="🌊港·澳·台" tvg-logo="",TVBS亚洲
+http://38.64.72.148/hls/modn/list/4005/chunklist1.m3u8
+#EXTINF:-1 tvg-name="中视新闻" group-title="🌊港·澳·台" tvg-logo="",中视新闻
+http://50.7.38.210:8072/zhongshinews_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="中视菁采" group-title="🌊港·澳·台" tvg-logo="",中视菁采
+http://167.88.62.43:64009/0.ts
+#EXTINF:-1 tvg-name="中视经典" group-title="🌊港·澳·台" tvg-logo="",中视经典
+http://167.88.62.43:64008/0.ts
+#EXTINF:-1 tvg-name="民视新闻" group-title="🌊港·澳·台" tvg-logo="",民视新闻
+http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="民视" group-title="🌊港·澳·台" tvg-logo="",民视
+http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1 tvg-name="中天新闻" group-title="🌊港·澳·台" tvg-logo="",中天新闻
+http://dev.sugonedu.com:8081/live/999ztxw.m3u8
+#EXTINF:-1 tvg-name="中天亚洲" group-title="🌊港·澳·台" tvg-logo="",中天亚洲
+http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
+#EXTINF:-1 tvg-name="东森综合" group-title="🌊港·澳·台" tvg-logo="",东森综合
+http://50.7.38.210:8072/ettvzhonghe/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=ba479c99434d981e292f4dbb05af3946
+#EXTINF:-1 tvg-name="东森美洲" group-title="🌊港·澳·台" tvg-logo="",东森美洲
+http://38.64.72.148/hls/modn/list/2016/chunklist1.m3u8
+#EXTINF:-1 tvg-name="东森超视" group-title="🌊港·澳·台" tvg-logo="",东森超视
+http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+#EXTINF:-1 tvg-name="寰宇新闻" group-title="🌊港·澳·台" tvg-logo="",寰宇新闻
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/hyxw.flv
